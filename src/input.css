@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+@theme {
+  --spacing-myContainer: 1320px;
+  --font-jost: "Jost", sans-serif;
+}
